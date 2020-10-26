@@ -10,6 +10,8 @@ My name is Paul Gaddy and I'm a high school senior at Fordham Preparatory School
 
 * This is the museum app I created in 10th grade. This project used a few different libraries and the premise of it is to click through different exhibits and see different photos from each exhibits along with descriptions of each item.(Java, Android Studio)
 
+![](https://postimg.cc/NKbKKntp)
 * This is the facial recognition project I worked on in 11th grade. You upload a picture of a person/people and it uses the catalog of labeled images and it labels each person in the photo. (Javascript)
 
+![](https://postimg.cc/MfkHk20K)
 * Lastly, I've been working on something at Google Launch for about 2-3 months. The project is basically Linkedin for the Google Code Next program. In it, you can view everyone's profile, edit your profile, send messages to others, book time to meet with the coaches, post on a forum, view the schedules of the coaches along with a few other features. Along with all of this, I included the pitch deck.(Node js, Firebase)
